@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.pdb
+
+# User / IDE / local files
+.vs/
+*.user
+*.suo
+*.log
+*.tmp
+Run-IslandOne.cmd
+settings.json
