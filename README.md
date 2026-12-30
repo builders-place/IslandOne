@@ -122,4 +122,4 @@ The exe ends up in `bin/Release/net8.0-windows10.0.19041.0/win-x64/publish/`.
 ## License & Support
 
 - **License**: Free for personal, educational, and non-commercial sharing and updates with attribution. Commercial use, bundling, or monetization requires a separate royalty/commercial agreement—see [LICENSE](../LICENSE).
-- **Sponsors & Donations**: Sponsorships and donations are always welcome to support development! (Add your GitHub Sponsors / Ko-fi / Buy Me a Coffee link here.)
+- **Sponsors & Donations**: Sponsorships and donations are always welcome to support development!
