@@ -382,10 +382,6 @@
 
                     <!-- System page: live CPU / GPU rings + memory, battery, uptime, fan -->
                     <Grid x:Name="SystemPage" Grid.Row="0" Margin="20,6,20,6" Visibility="Collapsed">
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="*"/>
-                            <RowDefinition Height="Auto"/>
-                        </Grid.RowDefinitions>
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="116"/>
                             <ColumnDefinition Width="*"/>
@@ -393,7 +389,7 @@
                         </Grid.ColumnDefinitions>
 
                         <!-- CPU ring -->
-                        <StackPanel Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <StackPanel Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center">
                             <Grid Width="76" Height="76">
                                 <Ellipse Stroke="#26FFFFFF" StrokeThickness="7"/>
                                 <Ellipse x:Name="CpuRing" Stroke="{DynamicResource AccentBrush}" StrokeThickness="7"
@@ -409,12 +405,11 @@
                                                HorizontalAlignment="Center"/>
                                 </StackPanel>
                             </Grid>
-                            <TextBlock x:Name="CpuFreq" Text="" Foreground="#B3FFFFFF" FontFamily="Segoe UI"
-                                       FontSize="12" HorizontalAlignment="Center" Margin="0,4,0,0" MinHeight="16"/>
+                            <TextBlock x:Name="CpuFreq" Height="0" Opacity="0" IsHitTestVisible="False"/>
                         </StackPanel>
 
                         <!-- middle: memory, battery, uptime, fan -->
-                        <StackPanel Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
                             <StackPanel Margin="0,1">
                                 <TextBlock x:Name="RamText" Text="--" Foreground="White" FontFamily="Segoe UI"
                                            FontSize="13.5" FontWeight="SemiBold" HorizontalAlignment="Center"/>
@@ -442,7 +437,7 @@
                         </StackPanel>
 
                         <!-- GPU ring -->
-                        <StackPanel Grid.Row="0" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <StackPanel Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center">
                             <Grid Width="76" Height="76">
                                 <Ellipse Stroke="#26FFFFFF" StrokeThickness="7"/>
                                 <Ellipse x:Name="GpuRing" Stroke="{DynamicResource AccentBrush}" StrokeThickness="7"
@@ -458,13 +453,10 @@
                                                HorizontalAlignment="Center"/>
                                 </StackPanel>
                             </Grid>
-                            <TextBlock x:Name="GpuCaption" Text="" Foreground="#B3FFFFFF" FontFamily="Segoe UI"
-                                       FontSize="12" HorizontalAlignment="Center" Margin="0,4,0,0" MinHeight="16"/>
+                            <TextBlock x:Name="GpuCaption" Height="0" Opacity="0" IsHitTestVisible="False"/>
                         </StackPanel>
 
-                        <TextBlock x:Name="TempHint" Grid.Row="1" Grid.ColumnSpan="3" Text="" Visibility="Collapsed"
-                                   Cursor="Hand" TextAlignment="Center" HorizontalAlignment="Center"
-                                   Foreground="#80FFFFFF" FontFamily="Segoe UI" FontSize="10" Margin="0,2,0,0"
+                        <TextBlock x:Name="TempHint" Height="0" Opacity="0" IsHitTestVisible="False"
                                    MouseLeftButtonUp="TempHint_Click"/>
                     </Grid>
                                     <!-- tab strip -->
